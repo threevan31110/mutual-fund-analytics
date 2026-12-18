@@ -68,7 +68,7 @@ def explore_fund_master(fund_master: pd.DataFrame) -> None:
         "Fund Houses": ["fund_house", "amc", "amc_name"],
         "Categories": ["category", "scheme_category"],
         "Sub-categories": ["sub_category", "scheme_sub_category"],
-        "Risk Grades": ["risk_grade", "risk_level", "riskometer"],
+        "Risk Grades": ["risk_category", "risk_grade", "risk_level", "riskometer"],
     }
 
     for label, candidates in col_groups.items():
